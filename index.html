@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- <meta name="google-site-verification" content="ISI_KODE_GSC" /> -->
+  <meta name="description" content="Sakata Studio (CV SAKATA) — Pengembang aplikasi Android utilitas dan perangkat lunak mobile dari Indonesia.">
+  <title>Sakata Studio — CV SAKATA | Mobile App &amp; Utility Software Development</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --muted: #475569;
+      --brand: #0f4c81;
+      --brand-dark: #0a365c;
+      --brand-soft: #e0f2fe;
+      --accent: #0284c7;
+      --border: #dbe4ee;
+      --radius-lg: 1.25rem;
+      --radius-md: 0.875rem;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05), 0 6px 20px rgba(15, 23, 42, 0.04);
+      --container-max: 68rem;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-block-size: 100dvb;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      inline-size: 1px !important;
+      block-size: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 0.75rem;
+      inset-inline-start: 0.75rem;
+      z-index: 100;
+      padding: 0.75rem 1.25rem;
+      background: var(--brand);
+      color: #ffffff;
+      border-radius: 0.5rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    :where(a:any-link, button):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      inline-size: 100%;
+      max-inline-size: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 1.25rem;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-block: 0.9rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--ink);
+      min-block-size: 44px;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      inline-size: 2.5rem;
+      block-size: 2.5rem;
+      border-radius: 0.75rem;
+      background: linear-gradient(135deg, var(--brand), var(--accent));
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 0.02em;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .brand-legal {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem 0.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      padding-inline: 0.75rem;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      color: var(--ink-secondary);
+      font-size: 0.925rem;
+      font-weight: 600;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-link:hover {
+      background-color: var(--surface-alt);
+      color: var(--brand);
+    }
+
+    main {
+      flex: 1 0 auto;
+    }
+
+    /* Hero */
+    .hero {
+      padding-block: clamp(3rem, 7vw, 5.25rem) clamp(2.5rem, 6vw, 4rem);
+      background:
+        radial-gradient(circle at 88% 12%, rgba(2, 132, 199, 0.12), transparent 42%),
+        radial-gradient(circle at 12% 85%, rgba(15, 76, 129, 0.08), transparent 45%),
+        var(--bg);
+      border-block-end: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-block-end: 1rem;
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.95rem, 4vw, 2.85rem);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .hero-lead {
+      margin: 0 0 1.75rem;
+      font-size: 1.05rem;
+      color: var(--ink-secondary);
+      max-inline-size: 56ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-block-size: 44px;
+      padding: 0.65rem 1.35rem;
+      border-radius: 0.75rem;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--brand);
+      color: #ffffff;
+      border: 1px solid var(--brand);
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-dark);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--brand);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    /* Studio Summary Card in Hero */
+    .org-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .org-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-block-end: 1rem;
+      margin-block-end: 1rem;
+      border-block-end: 1px solid var(--border);
+    }
+
+    .org-card-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .meta-list {
+      margin: 0;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .meta-row {
+      display: grid;
+      gap: 0.15rem;
+    }
+
+    .meta-row dt {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .meta-row dd {
+      margin: 0;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+
+    .meta-row a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    .meta-row a:hover {
+      text-decoration: underline;
+    }
+
+    /* Content Sections */
+    .section {
+      padding-block: clamp(2.75rem, 6vw, 4.25rem);
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-block: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-inline-size: 42rem;
+      margin-block-end: 2rem;
+    }
+
+    .section-head h2 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 1.5rem;
+    }
+
+    .info-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .info-panel h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      color: var(--brand-dark);
+    }
+
+    .info-panel p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+    }
+
+    .card-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+      gap: 1.25rem;
+    }
+
+    .service-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      display: grid;
+      grid-template-rows: auto auto 1fr;
+      gap: 0.6rem;
+    }
+
+    .icon-box {
+      display: grid;
+      place-items: center;
+      inline-size: 2.75rem;
+      block-size: 2.75rem;
+      border-radius: 0.75rem;
+      background: var(--brand-soft);
+      color: var(--brand);
+    }
+
+    .icon-box svg {
+      display: block;
+      inline-size: 1.35rem;
+      block-size: 1.35rem;
+    }
+
+    .service-card h3 {
+      margin: 0.25rem 0 0;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .service-card p {
+      margin: 0;
+      font-size: 0.925rem;
+      color: var(--muted);
+    }
+
+    /* Contact Section */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.5rem, 4vw, 2.25rem);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .contact-item {
+      min-inline-size: 0;
+    }
+
+    .contact-item h3 {
+      margin: 0 0 0.3rem;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .contact-item p {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-item a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding-block: 2.5rem 2rem;
+      margin-block-start: auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+      gap: 2rem;
+      padding-block-end: 1.75rem;
+      border-block-end: 1px solid rgba(203, 213, 225, 0.16);
+    }
+
+    .footer-title {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .footer-heading {
+      margin: 0 0 0.7rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94a3b8;
+    }
+
+    .footer-text {
+      margin: 0 0 0.4rem;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .footer-links a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 36px;
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: #7dd3fc;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-block-start: 1.25rem;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    .footer-bottom p {
+      margin: 0;
+    }
+
+    .footer-bottom a {
+      color: #94a3b8;
+      text-decoration: none;
+    }
+
+    .footer-bottom a:hover {
+      color: #7dd3fc;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Beranda Sakata Studio — CV SAKATA">
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span class="brand-text">
+          <span class="brand-name">Sakata Studio</span>
+          <span class="brand-legal">CV SAKATA</span>
+        </span>
+      </a>
+      <nav aria-label="Utama">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#tentang">Tentang Kami</a></li>
+          <li><a class="nav-link" href="#layanan">Layanan &amp; Produk</a></li>
+          <li><a class="nav-link" href="#kontak">Kontak</a></li>
+          <li><a class="nav-link" href="privacy-policy.html">Kebijakan Privasi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" lang="en">Mobile App &amp; Utility Software Development</span>
+          <h1 id="main-content" tabindex="-1">Membangun Aplikasi Android Utilitas yang Ringan, Andal, dan Berfokus pada Privasi</h1>
+          <p class="hero-lead">
+            <strong>Sakata Studio</strong> adalah studio pengembangan perangkat lunak mobile dari
+            <strong>CV SAKATA</strong>. Kami merancang dan memublikasikan aplikasi utilitas Android modern yang
+            cepat, hemat sumber daya, dan membantu produktivitas harian pengguna.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#layanan">Lihat Layanan Kami</a>
+            <a class="btn btn-secondary" href="#kontak">Hubungi Kami</a>
+          </div>
+        </div>
+
+        <aside class="org-card" aria-label="Ringkasan Profil Sakata Studio">
+          <div class="org-card-header">
+            <h2 class="org-card-title">Profil Pengembang</h2>
+            <span class="status-badge">Android Studio</span>
+          </div>
+          <dl class="meta-list">
+            <div class="meta-row">
+              <dt>Nama Studio</dt>
+              <dd>Sakata Studio</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Organisasi</dt>
+              <dd>CV SAKATA</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Bidang Utama</dt>
+              <dd lang="en">Mobile App &amp; Utility Software Development</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Email Dukungan</dt>
+              <dd><a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tentang" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tentang Kami</h2>
+          <p>
+            CV SAKATA beroperasi melalui merek pengembang <strong>Sakata Studio</strong> untuk menghadirkan
+            perangkat lunak mobile berkualitas tinggi di ekosistem Google Play.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="info-panel">
+            <h3>Fokus Kualitas &amp; Keamanan</h3>
+            <p>
+              Setiap aplikasi Android yang dikembangkan Sakata Studio dirancang mengikuti standar keamanan
+              perangkat terbaru, praktik izin minimum (<span lang="en">least-privilege permissions</span>), dan
+              kepatuhan penuh terhadap kebijakan Google Play.
+            </p>
+          </article>
+          <article class="info-panel">
+            <h3>Arsitektur Ringan &amp; <span lang="en">Offline-First</span></h3>
+            <p>
+              Kami mengutamakan kecepatan buka aplikasi, ukuran berkas yang efisien, dan kemampuan bekerja secara
+              optimal bahkan pada kondisi jaringan terbatas agar nyaman digunakan di berbagai perangkat Android.
+            </p>
+          </article>
+          <article class="info-panel">
+            <h3>Transparansi &amp; Dukungan Pengguna</h3>
+            <p>
+              Kami menyediakan kanal komunikasi yang jelas melalui email resmi untuk dukungan pengguna, pelaporan
+              kendala teknis, serta perlindungan privasi data yang transparan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="layanan" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Layanan &amp; Produk Aplikasi Android</h2>
+          <p>
+            Portofolio pengembangan kami berfokus pada aplikasi utilitas praktis yang menyelesaikan kebutuhan
+            nyata sehari-hari secara cepat dan aman.
+          </p>
+        </div>
+
+        <ul class="card-grid" role="list">
+          <li class="service-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Aplikasi Utilitas Harian</h3>
+            <p>
+              Alat bantu produktivitas, manajemen catatan, pengolah dokumen ringan, dan utilitas perangkat
+              Android dengan antarmuka bersih tanpa hambatan.
+            </p>
+          </li>
+
+          <li class="service-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Perangkat Lunak Berbasis Privasi</h3>
+            <p>
+              Pengembangan aplikasi dengan pemrosesan data langsung di perangkat (<span lang="en">on-device</span>)
+              untuk menjaga kerahasiaan data pribadi pengguna.
+            </p>
+          </li>
+
+          <li class="service-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Pengembangan &amp; Pemeliharaan Android</h3>
+            <p>
+              Perancangan antarmuka responsif, optimalisasi performa <span lang="en">Android App Bundle</span>
+              (AAB), serta pembaruan berkala mengikuti versi Android API terbaru.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="kontak" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Kontak &amp; Dukungan</h2>
+          <p>
+            Untuk pertanyaan umum, masukan, dukungan teknis aplikasi Android Sakata Studio, atau korespondensi
+            bisnis CV SAKATA, silakan hubungi kami melalui email berikut.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-item">
+            <h3>Email Resmi</h3>
+            <p><a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></p>
+          </div>
+          <a class="btn btn-primary" href="mailto:sakatagodev@gmail.com">Kirim Email ke Sakata Studio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Sakata Studio — CV SAKATA</p>
+          <p class="footer-text" lang="en">Mobile App &amp; Utility Software Development</p>
+          <p class="footer-text">Indonesia</p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Kontak</p>
+          <p class="footer-text">Email: sakatagodev@gmail.com</p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Tautan</p>
+          <ul class="footer-links">
+            <li><a href="privacy-policy.html">Kebijakan Privasi (Privacy Policy)</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#kontak">Hubungi Dukungan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CV SAKATA (Sakata Studio). Seluruh hak cipta dilindungi.</p>
+        <p><a href="privacy-policy.html">Kebijakan Privasi</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
