@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Sound Trim: Audio Cutter | Sakata Studio</title>
+  <meta name="description" content="Official Privacy Policy for Sound Trim: Audio Cutter by Sakata Studio — Created by Danias." />
+  <style>
+    :root { --bg:#f8fafc; --surface:#ffffff; --ink:#0f172a; --ink-secondary:#475569; --muted:#64748b; --brand:#6d28d9; --border:#e2e8f0; --radius:1rem; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; min-height:100vh; display:flex; flex-direction:column; }
+    .container { width:min(100% - 2rem, 860px); margin-inline:auto; }
+    .site-header { background:var(--surface); border-bottom:1px solid var(--border); padding-block:1rem; }
+    .header-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    .back-link { color:var(--brand); text-decoration:none; font-weight:600; font-size:0.92rem; }
+    .back-link:hover { text-decoration:underline; }
+    .header-legal { font-size:0.85rem; font-weight:700; color:var(--muted); }
+    main { flex:1 0 auto; padding-block:2.5rem 3.5rem; }
+    .policy-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:clamp(1.5rem,4vw,2.5rem); box-shadow:0 1px 2px rgba(15,23,42,.05),0 6px 20px rgba(15,23,42,.04); }
+    .badge { display:inline-block; padding:0.25rem 0.75rem; border-radius:999px; background:#f5f3ff; color:var(--brand); border:1px solid #ddd6fe; font-size:0.8rem; font-weight:700; margin-block-end:0.75rem; }
+    h1 { margin:0 0 0.5rem; font-size:clamp(1.5rem,3.5vw,2.1rem); line-height:1.25; }
+    .updated { margin:0 0 1.75rem; font-size:0.88rem; color:var(--muted); }
+    h2 { margin:1.75rem 0 0.6rem; font-size:1.12rem; color:var(--brand); }
+    p, ul { margin:0 0 0.95rem; color:var(--ink-secondary); font-size:0.97rem; }
+    ul { padding-inline-start:1.25rem; }
+    li + li { margin-block-start:0.45rem; }
+    .notice-box { margin-block:1.25rem; padding:1rem 1.25rem; border-radius:0.75rem; background:#f5f3ff; border:1px solid #ddd6fe; color:#4c1d95; font-size:0.93rem; }
+    .contact-box { margin-block-start:1.5rem; padding:1.25rem; border-radius:0.75rem; background:#f1f5f9; border:1px solid var(--border); }
+    .contact-box p { margin-block-end:0.35rem; }
+    .contact-box p:last-child { margin-block-end:0; }
+    .contact-box a { color:var(--brand); font-weight:600; text-decoration:none; }
+    footer { background:#0f172a; color:#94a3b8; padding-block:1.5rem; font-size:0.85rem; }
+    footer p { margin:0; color:#94a3b8; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="back-link" href="index.html">&larr; Back to Sakata Studio</a>
+      <span class="header-legal">Sakata Studio — Created by Danias</span>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <article class="policy-card">
+        <span class="badge">100% On-Device Audio &amp; Video Processing &bull; Zero File Uploads</span>
+        <h1>Privacy Policy — Sound Trim: Audio Cutter</h1>
+        <p class="updated">Last updated: December 14, 2026 &bull; Package ID: <code>id.soundtrim.sakata.app</code> &bull; Publisher: Sakata Studio — Created by Danias</p>
+        <p>
+          <strong>Sound Trim</strong> is developed and published by <strong>Sakata Studio — Created by Danias</strong>.
+          Sound Trim is an offline-first audio trimmer, ringtone maker, video-to-audio extractor, and 2-clip audio merger designed to process your media files directly on your Android device.
+        </p>
+        <div class="notice-box">
+          <strong>Strict Media Privacy Guarantee:</strong> All audio files (MP3, WAV, M4A, OGG, AAC) and video files (MP4, MOV, WEBM) you pick in Sound Trim are decoded, trimmed, mastered, merged, and encoded into 16-bit PCM WAV strictly inside your device's temporary local memory using Web Audio API. Sound Trim <strong>never uploads, copies, indexes, or transmits</strong> your audio or video files to any external server or third party.
+        </div>
+        <h2>1. Local Data &amp; On-Device Processing</h2>
+        <ul>
+          <li><strong>No Account &amp; Zero Cloud Storage:</strong> Recent export metadata (clip title, output duration, file size, sample rate, and export type), appearance/language preferences, and temporary 24-hour PRO Pass expiry timestamps are stored strictly locally on your device via Android local preferences (<code>@capacitor/preferences</code>).</li>
+          <li><strong>User-Initiated File Access &amp; Export:</strong> Sound Trim only reads audio or video files that you explicitly select through the system file picker. Exported 16-bit WAV clips are saved to temporary app cache (<code>@capacitor/filesystem</code>) solely so you can save or share them via Android Share (<code>@capacitor/share</code>).</li>
+          <li><strong>Full User Control:</strong> You can delete individual export log entries or wipe all local history and preferences at any time from Settings &rarr; Clear Local History &amp; Reset.</li>
+        </ul>
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly for Google Play Billing / RevenueCat purchase validation and Google AdMob ad delivery on the free tier. Core audio trimming, video-to-audio extraction, and merging work 100% offline.</li>
+          <li><strong>Billing (<code>com.android.vending.BILLING</code>):</strong> Used to process optional <strong>Sound Trim PRO</strong> subscriptions and lifetime purchases securely via Google Play.</li>
+          <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Google AdMob on the free tier for ad serving and measurement.</li>
+        </ul>
+        <h2>3. Advertising (Google AdMob) &amp; In-App Purchases (RevenueCat / Google Play Billing)</h2>
+        <ul>
+          <li><strong>Google AdMob (Free Tier):</strong> Free users see non-intrusive ads via Google AdMob (adaptive banner hidden during modals, cooldown-limited interstitials after completed exports, and optional opt-in rewarded video ads to unlock a 24-hour PRO Pass), which may process advertising identifiers and diagnostics per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Upgrading to <strong>Sound Trim PRO</strong> removes all ads immediately.</li>
+          <li><strong>Subscriptions &amp; One-Time Purchases:</strong> Optional PRO plans (Monthly, Yearly, Lifetime) are processed securely through Google Play Billing and validated by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> using anonymous app user IDs and purchase tokens.</li>
+        </ul>
+        <h2>4. Children's Privacy</h2>
+        <p>Sound Trim is intended for general audiences and does not knowingly collect personal information from children under 13.</p>
+        <h2>5. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy periodically. Any changes will appear on this page with an updated revision date.</p>
+        <h2>6. Contact Us</h2>
+        <div class="contact-box">
+          <p><strong>Sakata Studio — Created by Danias</strong></p>
+          <p>Support Email: <a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></p>
+          <p>Website: <a href="https://daniasherlambang.github.io/sakata-studio/">https://daniasherlambang.github.io/sakata-studio/</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer><div class="container"><p>&copy; 2026 Sakata Studio — Created by Danias. All rights reserved.</p></div></footer>
+</body>
+</html>

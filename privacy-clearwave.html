@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Clear Wave: Speaker Cleaner | Sakata Studio</title>
+  <meta name="description" content="Official Privacy Policy for Clear Wave: Speaker Cleaner by Sakata Studio — Created by Danias." />
+  <style>
+    :root { --bg:#f8fafc; --surface:#ffffff; --ink:#0f172a; --ink-secondary:#475569; --muted:#64748b; --brand:#0e7490; --border:#e2e8f0; --radius:1rem; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; min-height:100vh; display:flex; flex-direction:column; }
+    .container { width:min(100% - 2rem, 860px); margin-inline:auto; }
+    .site-header { background:var(--surface); border-bottom:1px solid var(--border); padding-block:1rem; }
+    .header-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    .back-link { color:var(--brand); text-decoration:none; font-weight:600; font-size:0.92rem; }
+    .back-link:hover { text-decoration:underline; }
+    .header-legal { font-size:0.85rem; font-weight:700; color:var(--muted); }
+    main { flex:1 0 auto; padding-block:2.5rem 3.5rem; }
+    .policy-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:clamp(1.5rem,4vw,2.5rem); box-shadow:0 1px 2px rgba(15,23,42,.05),0 6px 20px rgba(15,23,42,.04); }
+    .badge { display:inline-block; padding:0.25rem 0.75rem; border-radius:999px; background:#ecfeff; color:var(--brand); border:1px solid #a5f3fc; font-size:0.8rem; font-weight:700; margin-block-end:0.75rem; }
+    h1 { margin:0 0 0.5rem; font-size:clamp(1.5rem,3.5vw,2.1rem); line-height:1.25; }
+    .updated { margin:0 0 1.75rem; font-size:0.88rem; color:var(--muted); }
+    h2 { margin:1.75rem 0 0.6rem; font-size:1.12rem; color:var(--brand); }
+    p, ul { margin:0 0 0.95rem; color:var(--ink-secondary); font-size:0.97rem; }
+    ul { padding-inline-start:1.25rem; }
+    li + li { margin-block-start:0.45rem; }
+    .notice-box { margin-block:1.25rem; padding:1rem 1.25rem; border-radius:0.75rem; background:#ecfeff; border:1px solid #a5f3fc; color:#164e63; font-size:0.93rem; }
+    .contact-box { margin-block-start:1.5rem; padding:1.25rem; border-radius:0.75rem; background:#f1f5f9; border:1px solid var(--border); }
+    .contact-box p { margin-block-end:0.35rem; }
+    .contact-box p:last-child { margin-block-end:0; }
+    .contact-box a { color:var(--brand); font-weight:600; text-decoration:none; }
+    footer { background:#0f172a; color:#94a3b8; padding-block:1.5rem; font-size:0.85rem; }
+    footer p { margin:0; color:#94a3b8; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="back-link" href="index.html">&larr; Back to Sakata Studio</a>
+      <span class="header-legal">Sakata Studio — Created by Danias</span>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <article class="policy-card">
+        <span class="badge">100% On-Device Acoustic DSP &bull; Zero Audio Recording or Upload</span>
+        <h1>Privacy Policy — Clear Wave: Speaker Cleaner</h1>
+        <p class="updated">Last updated: December 14, 2026 &bull; Package ID: <code>id.clearwave.sakata.app</code> &bull; Publisher: Sakata Studio — Created by Danias</p>
+        <p>
+          <strong>Clear Wave: Speaker Cleaner</strong> is developed and published by <strong>Sakata Studio — Created by Danias</strong>.
+          Clear Wave is an offline-first acoustic speaker cleaner, stereo channel tester, and Before/After speaker loudness checker designed to run directly on your Android device.
+        </p>
+        <div class="notice-box">
+          <strong>Strict Microphone Privacy Guarantee:</strong> When you use the optional Before/After Speaker Loudness Check (dB), Clear Wave calculates real-time RMS acoustic amplitude strictly in temporary memory on your device. Clear Wave <strong>never records, saves, stores, or transmits</strong> any voice or raw audio files to any server or third party.
+        </div>
+        <h2>1. Local Data &amp; On-Device Processing</h2>
+        <ul>
+          <li><strong>No Account &amp; Zero Cloud Database:</strong> Cleaning session history (date, cleaning mode, duration, Before/After dB numbers), emergency checklist progress, and appearance/language preferences are stored strictly locally on your device via Android local storage (<code>@capacitor/preferences</code>).</li>
+          <li><strong>Shareable PNG Result Cards:</strong> Before/After dB result cards are rendered locally on your device using HTML5 Canvas and are only shared when you explicitly tap Share (<code>@capacitor/filesystem</code> &amp; <code>@capacitor/share</code>).</li>
+          <li><strong>Full User Control:</strong> You can delete individual cleaning sessions or wipe all local data at any time from Settings &rarr; Clear Local History &amp; Reset.</li>
+        </ul>
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><strong>Microphone (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>):</strong> Optional permission requested only when you run the Before/After Speaker Loudness Check (dB) to measure real-time speaker volume levels locally.</li>
+          <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used to assist dust &amp; moisture dislodgement with subtle haptic micro-pulses during Dust &amp; Deep Clean modes (can be toggled off in Settings).</li>
+          <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly for Google Play Billing / RevenueCat purchase validation and Google AdMob ad delivery on the free tier.</li>
+          <li><strong>Billing (<code>com.android.vending.BILLING</code>):</strong> Used to process optional <strong>Clear Wave PRO</strong> subscriptions and lifetime purchases securely via Google Play.</li>
+          <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Google AdMob on the free tier for ad serving and measurement.</li>
+        </ul>
+        <h2>3. Advertising (Google AdMob) &amp; In-App Purchases (RevenueCat / Google Play Billing)</h2>
+        <ul>
+          <li><strong>Google AdMob (Free Tier):</strong> Free users see non-intrusive ads via Google AdMob (adaptive banner, cooldown-limited interstitials after completed actions, and optional opt-in rewarded video ads to unlock a 24-hour PRO Pass), which may process advertising identifiers and diagnostics per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Upgrading to <strong>Clear Wave PRO</strong> removes all ads immediately.</li>
+          <li><strong>Subscriptions &amp; One-Time Purchases:</strong> Optional PRO plans (Monthly, Yearly, Lifetime) are processed securely through Google Play Billing and validated by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> using anonymous app user IDs and purchase tokens.</li>
+        </ul>
+        <h2>4. Hardware Safety Notice</h2>
+        <p>Clear Wave uses standard audio output frequencies within your device's normal speaker capabilities. Acoustic ejection cannot repair physically torn speaker cones or severe internal liquid short-circuits. Always follow safe drying procedures before charging a wet device.</p>
+        <h2>5. Children's Privacy</h2>
+        <p>Clear Wave is intended for general audiences and does not knowingly collect personal information from children under 13.</p>
+        <h2>6. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy periodically. Any changes will appear on this page with an updated revision date.</p>
+        <h2>7. Contact Us</h2>
+        <div class="contact-box">
+          <p><strong>Sakata Studio — Created by Danias</strong></p>
+          <p>Support Email: <a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></p>
+          <p>Website: <a href="https://daniasherlambang.github.io/sakata-studio/">https://daniasherlambang.github.io/sakata-studio/</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer><div class="container"><p>&copy; 2026 Sakata Studio — Created by Danias. All rights reserved.</p></div></footer>
+</body>
+</html>

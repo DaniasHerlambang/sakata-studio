@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Zoom Read: Magnifier &amp; Light | Sakata Studio</title>
+  <meta name="description" content="Official Privacy Policy for Zoom Read: Magnifier &amp; Light by Sakata Studio — Created by Danias." />
+  <style>
+    :root { --bg:#f6f7f9; --surface:#ffffff; --ink:#111418; --ink-secondary:#3b4452; --muted:#505968; --brand:#1d4ed8; --border:#dde2ea; --radius:1rem; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; min-height:100vh; display:flex; flex-direction:column; }
+    .container { width:min(100% - 2rem, 860px); margin-inline:auto; }
+    .site-header { background:var(--surface); border-bottom:1px solid var(--border); padding-block:1rem; }
+    .header-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    .back-link { color:var(--brand); text-decoration:none; font-weight:600; font-size:0.92rem; }
+    .back-link:hover { text-decoration:underline; }
+    .header-legal { font-size:0.85rem; font-weight:700; color:var(--muted); }
+    main { flex:1 0 auto; padding-block:2.5rem 3.5rem; }
+    .policy-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:clamp(1.5rem,4vw,2.5rem); box-shadow:0 1px 2px rgba(15,23,42,.05),0 6px 20px rgba(15,23,42,.04); }
+    .badge { display:inline-block; padding:0.25rem 0.75rem; border-radius:999px; background:#eff6ff; color:var(--brand); border:1px solid #bfdbfe; font-size:0.8rem; font-weight:700; margin-block-end:0.75rem; }
+    h1 { margin:0 0 0.5rem; font-size:clamp(1.5rem,3.5vw,2.1rem); line-height:1.25; }
+    .updated { margin:0 0 1.75rem; font-size:0.88rem; color:var(--muted); }
+    h2 { margin:1.75rem 0 0.6rem; font-size:1.12rem; color:var(--brand); }
+    p, ul { margin:0 0 0.95rem; color:var(--ink-secondary); font-size:0.97rem; }
+    ul { padding-inline-start:1.25rem; }
+    li + li { margin-block-start:0.45rem; }
+    .notice-box { margin-block:1.25rem; padding:1rem 1.25rem; border-radius:0.75rem; background:#eff6ff; border:1px solid #bfdbfe; color:#1e3a8a; font-size:0.93rem; }
+    .contact-box { margin-block-start:1.5rem; padding:1.25rem; border-radius:0.75rem; background:#eef0f4; border:1px solid var(--border); }
+    .contact-box p { margin-block-end:0.35rem; }
+    .contact-box p:last-child { margin-block-end:0; }
+    .contact-box a { color:var(--brand); font-weight:600; text-decoration:none; }
+    footer { background:#0b0d10; color:#959fae; padding-block:1.5rem; font-size:0.85rem; }
+    footer p { margin:0; color:#959fae; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="back-link" href="index.html">&larr; Back to Sakata Studio</a>
+      <span class="header-legal">Sakata Studio — Created by Danias</span>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <article class="policy-card">
+        <span class="badge">100% On-Device Camera Magnifier &bull; Zero Photo Uploads</span>
+        <h1>Privacy Policy — Zoom Read: Magnifier &amp; Light</h1>
+        <p class="updated">Last updated: December 14, 2026 &bull; Package ID: <code>id.zoomread.sakata.app</code> &bull; Publisher: Sakata Studio — Created by Danias</p>
+        <p>
+          <strong>Zoom Read: Magnifier &amp; Light</strong> is developed and published by <strong>Sakata Studio — Created by Danias</strong>.
+          Zoom Read is an offline-first accessibility camera magnifier, flashlight reading aid, freeze-frame viewer, and high-contrast low-vision filter tool built to run strictly on your Android device.
+        </p>
+        <div class="notice-box">
+          <strong>Strict Camera &amp; Photo Privacy Guarantee:</strong> Your live camera feed, frozen reading frames, and saved magnified snapshots (such as medicine bottles, receipts, serial numbers, or Wi-Fi stickers) are processed <strong>100% on-device offline</strong>. Zoom Read <strong>never uploads, transmits, backs up to cloud servers, or shares</strong> any camera frames or photos unless you explicitly tap Share.
+        </div>
+        <h2>1. Local Data &amp; On-Device Processing</h2>
+        <ul>
+          <li><strong>No Account &amp; Zero Cloud Database:</strong> Saved reading snapshots, custom labels, accessibility text size, theme, auto-torch, and language settings are stored exclusively in local storage on your Android device (<code>@capacitor/preferences</code>).</li>
+          <li><strong>On-Device Image Filters &amp; Share:</strong> High-contrast filters (High B&amp;W, Inverted, Yellow-on-Black, Blue Light Comfort, and Sharpen + Edge Boost) are rendered strictly locally via WebView GPU/Canvas. Exporting or sharing a snapshot writes a temporary local file only when you tap Share (<code>@capacitor/filesystem</code> &amp; <code>@capacitor/share</code>).</li>
+          <li><strong>Full User Control:</strong> You can delete any individual snapshot or wipe all saved snapshots and preferences at any time via Settings &rarr; Clear All Saved Snaps &amp; Settings.</li>
+        </ul>
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used strictly to display the real-time magnified viewfinder (1x–10x) and capture frozen frames when you tap Freeze or Save Snap. Never records video or uploads photos.</li>
+          <li><strong>Flashlight / Torch (<code>android.permission.FLASHLIGHT</code>):</strong> Used strictly to toggle your rear LED flashlight for illuminating fine print in dim lighting (falls back gracefully to a local screen reading light if hardware torch is unavailable).</li>
+          <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly for Google Play Billing / RevenueCat purchase verification and Google AdMob ad serving on the free tier.</li>
+          <li><strong>Billing (<code>com.android.vending.BILLING</code>):</strong> Used to process optional <strong>Zoom Read PRO</strong> one-time Lifetime or subscription purchases securely through Google Play.</li>
+          <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Google AdMob on the free tier for ad delivery and measurement.</li>
+        </ul>
+        <h2>3. Advertising (Google AdMob) &amp; In-App Purchases (RevenueCat / Google Play Billing)</h2>
+        <ul>
+          <li><strong>Google AdMob (Free Tier):</strong> Free users may see non-intrusive ads via Google AdMob (adaptive banner shown only on Library and Settings tabs — never over the live camera magnifier — cooldown-limited interstitials after completed library actions, and optional opt-in rewarded video ads to unlock a 24-hour PRO Pass). AdMob may process advertising identifiers and diagnostics per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Upgrading to <strong>Zoom Read PRO</strong> removes all ads immediately.</li>
+          <li><strong>Subscriptions &amp; One-Time Purchases:</strong> Optional PRO plans (Lifetime Ad-Free, Yearly, Monthly) are processed securely via Google Play Billing and validated by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> using anonymous app user IDs and purchase tokens.</li>
+        </ul>
+        <h2>4. Accessibility &amp; Medical Disclaimer</h2>
+        <p>Zoom Read is a visual magnification aid intended to assist everyday reading of small print. It is not a certified medical device. Always verify critical prescription dosage instructions with your doctor or pharmacist.</p>
+        <h2>5. Children's Privacy</h2>
+        <p>Zoom Read is designed for general audiences and does not knowingly collect personal information from children under 13.</p>
+        <h2>6. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy periodically. Any changes will appear on this page with an updated revision date.</p>
+        <h2>7. Contact Us</h2>
+        <div class="contact-box">
+          <p><strong>Sakata Studio — Created by Danias</strong></p>
+          <p>Support Email: <a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></p>
+          <p>Website: <a href="https://daniasherlambang.github.io/sakata-studio/">https://daniasherlambang.github.io/sakata-studio/</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer><div class="container"><p>&copy; 2026 Sakata Studio — Created by Danias. All rights reserved.</p></div></footer>
+</body>
+</html>

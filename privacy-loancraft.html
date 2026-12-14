@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Loan Craft: EMI &amp; Mortgage | Sakata Studio</title>
+  <meta name="description" content="Official Privacy Policy for Loan Craft: EMI &amp; Mortgage by Sakata Studio — Created by Danias." />
+  <style>
+    :root { --bg:#f5f7fa; --surface:#ffffff; --ink:#0f172a; --ink-secondary:#475569; --muted:#57606f; --brand:#0f766e; --border:#e2e8f0; --radius:1rem; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; min-height:100vh; display:flex; flex-direction:column; }
+    .container { width:min(100% - 2rem, 860px); margin-inline:auto; }
+    .site-header { background:var(--surface); border-bottom:1px solid var(--border); padding-block:1rem; }
+    .header-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    .back-link { color:var(--brand); text-decoration:none; font-weight:600; font-size:0.92rem; }
+    .back-link:hover { text-decoration:underline; }
+    .header-legal { font-size:0.85rem; font-weight:700; color:var(--muted); }
+    main { flex:1 0 auto; padding-block:2.5rem 3.5rem; }
+    .policy-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:clamp(1.5rem,4vw,2.5rem); box-shadow:0 1px 2px rgba(15,23,42,.05), 0 6px 20px rgba(15,23,42,.04); }
+    .badge { display:inline-block; padding:0.25rem 0.75rem; border-radius:999px; background:#f0fdfa; color:var(--brand); border:1px solid #99f6e4; font-size:0.8rem; font-weight:700; margin-block-end:0.75rem; }
+    h1 { margin:0 0 0.5rem; font-size:clamp(1.5rem,3.5vw,2.1rem); line-height:1.25; }
+    .updated { margin:0 0 1.75rem; font-size:0.88rem; color:var(--muted); }
+    h2 { margin:1.75rem 0 0.6rem; font-size:1.12rem; color:var(--brand); }
+    p, ul { margin:0 0 0.95rem; color:var(--ink-secondary); font-size:0.97rem; }
+    ul { padding-inline-start:1.25rem; }
+    li + li { margin-block-start:0.45rem; }
+    .notice-box { margin-block:1.25rem; padding:1rem 1.25rem; border-radius:0.75rem; background:#f0fdfa; border:1px solid #99f6e4; color:#134e4a; font-size:0.93rem; }
+    .contact-box { margin-block-start:1.5rem; padding:1.25rem; border-radius:0.75rem; background:#f1f5f9; border:1px solid var(--border); }
+    .contact-box p { margin-block-end:0.35rem; }
+    .contact-box p:last-child { margin-block-end:0; }
+    .contact-box a { color:var(--brand); font-weight:600; text-decoration:none; }
+    footer { background:#0f172a; color:#94a3b8; padding-block:1.5rem; font-size:0.85rem; }
+    footer p { margin:0; color:#94a3b8; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="back-link" href="index.html">&larr; Back to Sakata Studio</a>
+      <span class="header-legal">Sakata Studio — Created by Danias</span>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <article class="policy-card">
+        <span class="badge">100% Offline Financial Calculator &bull; Zero Bank Credentials</span>
+        <h1>Privacy Policy — Loan Craft: EMI &amp; Mortgage</h1>
+        <p class="updated">Last updated: December 14, 2026 &bull; Package ID: <code>id.loancraft.sakata.app</code> &bull; Publisher: Sakata Studio — Created by Danias</p>
+        <p>
+          <strong>Loan Craft: EMI &amp; Mortgage</strong> is developed and published by <strong>Sakata Studio — Created by Danias</strong>.
+          Loan Craft is a private, offline-first EMI, mortgage, KPR, auto loan, bank comparison, compound interest, and amortization schedule calculator built directly for your Android device.
+        </p>
+        <div class="notice-box">
+          <strong>Financial Planning Disclaimer:</strong> Loan Craft is strictly an offline simulation and calculation utility. It never connects to bank accounts, never requests credit bureau data, and does not provide formal lending or legal financial advice.
+        </div>
+        <h2>1. Financial Calculations &amp; 100% Local On-Device Storage</h2>
+        <ul>
+          <li><strong>No Account &amp; No Cloud Upload:</strong> All loan simulations, down payment values, interest rates, bank offer comparisons, compound growth figures, saved scenarios, and display preferences are computed and stored exclusively on your device via Android local storage (<code>@capacitor/preferences</code>). We do not operate a backend server for user financial figures and never sell or transmit your calculations.</li>
+          <li><strong>Local PNG &amp; CSV Exports:</strong> Loan summary PNG cards and CSV amortization schedules are rendered locally on your device and are only shared when you explicitly initiate Android's system Share dialog (<code>@capacitor/filesystem</code> &amp; <code>@capacitor/share</code>).</li>
+          <li><strong>Full User Control:</strong> You can delete individual saved scenarios or erase all local scenarios and settings at any time from Settings &rarr; Clear All Local Data.</li>
+        </ul>
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly for Google Play Billing / RevenueCat purchase verification and Google AdMob ad serving on the free tier. All calculators work 100% offline.</li>
+          <li><strong>Billing (<code>com.android.vending.BILLING</code>):</strong> Used to process optional <strong>Loan Craft PRO</strong> subscriptions and lifetime upgrades securely via Google Play.</li>
+          <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Google AdMob on the free tier for ad delivery and performance measurement.</li>
+        </ul>
+        <h2>3. Advertising (Google AdMob) &amp; In-App Purchases (RevenueCat / Google Play Billing)</h2>
+        <ul>
+          <li><strong>Google AdMob (Free Tier):</strong> Free users see non-intrusive ads via Google AdMob (adaptive banner, strict cooldown interstitials, and optional 100% opt-in rewarded video ads to unlock a 24-hour PRO Pass), which may process device identifiers and diagnostics in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Upgrading to <strong>Loan Craft PRO</strong> or activating a 24-hour PRO Pass removes banner and interstitial ads immediately.</li>
+          <li><strong>Subscriptions &amp; One-Time Purchases:</strong> Optional PRO plans (Monthly, Yearly, Lifetime) are processed securely through Google Play Billing and validated by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> using anonymous app user IDs and purchase tokens.</li>
+        </ul>
+        <h2>4. Children's Privacy</h2>
+        <p>Loan Craft is intended for general audiences and does not knowingly collect personal information from children under 13.</p>
+        <h2>5. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy periodically. Any revisions will be posted on this page with an updated effective date.</p>
+        <h2>6. Contact Us</h2>
+        <div class="contact-box">
+          <p><strong>Sakata Studio — Created by Danias</strong></p>
+          <p>Support Email: <a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></p>
+          <p>Website: <a href="https://daniasherlambang.github.io/sakata-studio/">https://daniasherlambang.github.io/sakata-studio/</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer><div class="container"><p>&copy; 2026 Sakata Studio — Created by Danias. All rights reserved.</p></div></footer>
+</body>
+</html>
