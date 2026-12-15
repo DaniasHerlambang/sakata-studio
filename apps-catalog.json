@@ -1,0 +1,118 @@
+{
+  "studio": "Sakata Studio",
+  "updatedAt": "2026-12-16",
+  "apps": [
+    {
+      "packageId": "id.thermalprint.sakata.app",
+      "name": "Thermal Print",
+      "category": "tools",
+      "taglineEn": "Bluetooth 58/80mm POS receipt printer",
+      "taglineId": "Cetak struk POS Bluetooth 58/80mm cepat",
+      "badge": "POS"
+    },
+    {
+      "packageId": "id.pasukuran.nava.app",
+      "name": "Size Fit",
+      "category": "tools",
+      "taglineEn": "Compress photos & PDF to exact KB",
+      "taglineId": "Kompres foto & PDF pas ukuran KB",
+      "badge": "PDF"
+    },
+    {
+      "packageId": "id.invoiceswift.sakata.app",
+      "name": "Invoice Swift",
+      "category": "finance",
+      "taglineEn": "Fast PDF invoice & estimate maker",
+      "taglineId": "Buat invoice & kwitansi PDF instan",
+      "badge": "BIZ"
+    },
+    {
+      "packageId": "id.receiptsnap.sakata.app",
+      "name": "Receipt Snap",
+      "category": "finance",
+      "taglineEn": "Expense scanner & tax report organizer",
+      "taglineId": "Scan struk belanja & rekap pengeluaran",
+      "badge": "TAX"
+    },
+    {
+      "packageId": "id.subguard.sakata.app",
+      "name": "Sub Guard",
+      "category": "finance",
+      "taglineEn": "Track subscriptions & bill reminders",
+      "taglineId": "Pantau langganan & pengingat tagihan",
+      "badge": "BILL"
+    },
+    {
+      "packageId": "id.splitbillpro.sakata.app",
+      "name": "Split Bill Pro",
+      "category": "finance",
+      "taglineEn": "Split group bills, tax & tips easily",
+      "taglineId": "Bagi tagihan nongkrong & pajak rapi",
+      "badge": "SPLIT"
+    },
+    {
+      "packageId": "id.signsnap.sakata.app",
+      "name": "Sign Snap",
+      "category": "tools",
+      "taglineEn": "Fast offline PDF e-signature & stamp",
+      "taglineId": "Tanda tangan PDF & materai digital cepat",
+      "badge": "SIGN"
+    },
+    {
+      "packageId": "id.geobukti.sakata.app",
+      "name": "Geo Bukti",
+      "category": "tools",
+      "taglineEn": "GPS map camera & timestamp watermark",
+      "taglineId": "Kamera GPS koordinat & stempel waktu",
+      "badge": "GPS"
+    },
+    {
+      "packageId": "id.decibelpro.sakata.app",
+      "name": "Decibel Pro",
+      "category": "tools",
+      "taglineEn": "Accurate dB sound level meter",
+      "taglineId": "Alat ukur kebisingan suara dB akurat",
+      "badge": "dB"
+    },
+    {
+      "packageId": "id.fastpulse.sakata.app",
+      "name": "Fast Pulse",
+      "category": "health",
+      "taglineEn": "Intermittent fasting timer & tracker",
+      "taglineId": "Timer puasa intermiten & progres harian",
+      "badge": "FAST"
+    },
+    {
+      "packageId": "id.habitgrid.sakata.app",
+      "name": "Habit Grid",
+      "category": "health",
+      "taglineEn": "Visual streak heatmap habit tracker",
+      "taglineId": "Pelacak kebiasaan harian & streak grid",
+      "badge": "HABIT"
+    },
+    {
+      "packageId": "id.moodvault.sakata.app",
+      "name": "Mood Vault",
+      "category": "health",
+      "taglineEn": "Private PIN-locked mood diary",
+      "taglineId": "Jurnal suasana hati offline dengan PIN",
+      "badge": "MOOD"
+    },
+    {
+      "packageId": "id.gridflow.sakata.app",
+      "name": "Grid Flow",
+      "category": "creative",
+      "taglineEn": "Seamless Instagram carousel & collage",
+      "taglineId": "Buat grid & carousel Instagram rapi",
+      "badge": "GRID"
+    },
+    {
+      "packageId": "id.lensprompt.nava.app",
+      "name": "Lens Prompt",
+      "category": "creative",
+      "taglineEn": "Floating video teleprompter for creators",
+      "taglineId": "Teleprompter video halus untuk konten",
+      "badge": "REC"
+    }
+  ]
+}
