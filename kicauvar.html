@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Kicau Var: Bird VAR &amp; Sound AI — Google Play</title>
+  <meta name="description" content="Analisis suara burung offline, masteran interaktif, video AR 3D, dan arena VAR MP4 hingga 6 kontestan. Unduh resmi di Google Play Store." />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://daniasherlambang.github.io/sakata-studio/kicauvar.html" />
+  <meta property="og:title" content="Kicau Var: Bird VAR &amp; Sound AI" />
+  <meta property="og:description" content="Analisis suara burung AI offline, test respon masteran, video AR 3D &amp; arena VAR MP4. Unduh di Google Play Store." />
+  <meta property="og:image" content="https://daniasherlambang.github.io/sakata-studio/assets/kicauvar-icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Kicau Var: Bird VAR &amp; Sound AI" />
+  <meta name="twitter:description" content="Analisis suara burung AI offline, masteran, video AR 3D &amp; VAR MP4." />
+  <meta name="twitter:image" content="https://daniasherlambang.github.io/sakata-studio/assets/kicauvar-icon.png" />
+
+  <link rel="icon" type="image/png" href="assets/kicauvar-icon.png" />
+
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --muted: #64748b;
+      --brand: #0e7490;
+      --brand-hover: #155e75;
+      --brand-soft: #ecfeff;
+      --brand-border: #a5f3fc;
+      --secondary-bg: #f1f5f9;
+      --secondary-hover: #e2e8f0;
+      --border: #e2e8f0;
+      --tip-bg: #f8fafc;
+      --shadow: 0 12px 32px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #070b14;
+        --surface: #0f172a;
+        --ink: #f8fafc;
+        --ink-secondary: #cbd5e1;
+        --muted: #94a3b8;
+        --brand: #06b6d4;
+        --brand-hover: #22d3ee;
+        --brand-soft: rgba(6, 182, 212, 0.14);
+        --brand-border: rgba(34, 211, 238, 0.35);
+        --secondary-bg: #1e293b;
+        --secondary-hover: #334155;
+        --border: #1e293b;
+        --tip-bg: #111c33;
+        --shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 1.25rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at top right, var(--brand-soft), transparent 48%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .card {
+      width: min(100%, 420px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1.5rem;
+      padding: 2rem 1.5rem 1.5rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .icon-wrap {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 1.1rem;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+      background: var(--secondary-bg);
+    }
+
+    .icon-wrap img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      border: 1px solid var(--brand-border);
+      color: var(--brand);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.65rem;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.4rem;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    .subtitle {
+      margin: 0 auto 1.25rem;
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+      max-width: 34ch;
+    }
+
+    .status {
+      margin: 0 0 1rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      min-height: 1.25em;
+    }
+
+    .actions {
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      min-height: 48px;
+      padding: 0.75rem 1rem;
+      border-radius: 0.9rem;
+      font: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 150ms ease, transform 100ms ease;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn-primary {
+      background: var(--brand);
+      color: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .btn-primary {
+        color: #06222b;
+      }
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-hover);
+    }
+
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+    }
+
+    .btn-secondary {
+      background: var(--secondary-bg);
+      color: var(--ink);
+      border-color: var(--border);
+      font-size: 0.85rem;
+      font-weight: 600;
+      min-height: 42px;
+    }
+
+    .btn-secondary:hover {
+      background: var(--secondary-hover);
+    }
+
+    .tip {
+      margin: 1.1rem 0 0;
+      padding: 0.75rem 0.9rem;
+      border-radius: 0.8rem;
+      background: var(--tip-bg);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--ink-secondary);
+      text-align: left;
+    }
+
+    .tip strong {
+      color: var(--ink);
+    }
+
+    footer {
+      margin-top: 1.15rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--brand);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="icon-wrap">
+      <img src="assets/kicauvar-icon.png" alt="Ikon Kicau Var" width="96" height="96" />
+    </div>
+
+    <span class="badge">GRATIS DI GOOGLE PLAY</span>
+    <h1>Kicau Var: Bird VAR &amp; Sound AI</h1>
+    <p class="subtitle">
+      Analisis suara burung AI offline, test respon masteran, video AR 3D, dan arena VAR MP4 hingga 6 kontestan.
+    </p>
+
+    <p id="status" class="status">Membuka Google Play Store…</p>
+
+    <div class="actions">
+      <a
+        id="openPlayBtn"
+        class="btn btn-primary"
+        href="https://play.google.com/store/apps/details?id=id.kicauvar.sakata.app&amp;hl=id"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3.609 1.814L13.792 12 3.61 22.186a1.65 1.65 0 0 1-.61-1.292V3.106c0-.5.228-.969.609-1.292zm11.24 11.241l2.845 2.845-10.97 6.263 8.125-9.108zm3.749-1.918l2.533 1.446a.999.999 0 0 1 0 1.734l-2.533 1.446-3.133-3.133 3.133-3.493zM6.724 1.837l10.97 6.263-2.845 2.845-8.125-9.108z"/>
+        </svg>
+        Buka di Google Play
+      </a>
+
+      <div class="btn-row">
+        <a
+          class="btn btn-secondary"
+          href="https://play.google.com/store/apps/details?id=id.kicauvar.sakata.app&amp;hl=id"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Via Browser
+        </a>
+        <button id="copyBtn" type="button" class="btn btn-secondary">
+          Salin Link
+        </button>
+      </div>
+    </div>
+
+    <div class="tip">
+      <strong>Dari Instagram / TikTok?</strong> Kalau tombol belum langsung membuka aplikasi Play Store, ketuk ikon <strong>⋮</strong> di pojok kanan atas lalu pilih <strong>Buka di browser</strong>.
+    </div>
+
+    <footer>
+      <span>Sakata Studio — Created by Danias</span>
+      <a href="privacy-kicauvar.html">Kebijakan Privasi</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var WEB_URL = "https://play.google.com/store/apps/details?id=id.kicauvar.sakata.app&hl=id";
+      var INTENT_URL =
+        "intent://details?id=id.kicauvar.sakata.app&hl=id" +
+        "#Intent;scheme=market;package=com.android.vending;" +
+        "S.browser_fallback_url=" + encodeURIComponent(WEB_URL) + ";end";
+
+      var isAndroid = /Android/i.test(navigator.userAgent);
+      var openBtn = document.getElementById("openPlayBtn");
+      var statusEl = document.getElementById("status");
+      var copyBtn = document.getElementById("copyBtn");
+
+      if (isAndroid) {
+        openBtn.setAttribute("href", INTENT_URL);
+        var key = "kicauvar_redirected_v1";
+        var alreadyTried = false;
+        try {
+          alreadyTried = sessionStorage.getItem(key) === "1";
+          if (!alreadyTried) sessionStorage.setItem(key, "1");
+        } catch (e) {}
+
+        if (!alreadyTried) {
+          setTimeout(function () {
+            window.location.href = INTENT_URL;
+          }, 400);
+          setTimeout(function () {
+            statusEl.textContent = "Jika belum terbuka otomatis, ketuk tombol di bawah.";
+          }, 1800);
+        } else {
+          statusEl.textContent = "Ketuk tombol di bawah untuk membuka Google Play.";
+        }
+      } else {
+        statusEl.textContent = "Siap diunduh untuk perangkat Android.";
+      }
+
+      copyBtn.addEventListener("click", function () {
+        var reset = function () {
+          setTimeout(function () {
+            copyBtn.textContent = "Salin Link";
+          }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(WEB_URL).then(function () {
+            copyBtn.textContent = "Tersalin!";
+            reset();
+          }).catch(function () {
+            window.prompt("Salin link Google Play:", WEB_URL);
+          });
+        } else {
+          window.prompt("Salin link Google Play:", WEB_URL);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
