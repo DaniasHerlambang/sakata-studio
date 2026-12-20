@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Shift Pay: Roster &amp; Overtime | Sakata Studio</title>
+  <meta name="description" content="Official Privacy Policy for Shift Pay by Sakata Studio — Created by Danias." />
+  <style>
+    :root { --bg:#f8fafc; --surface:#ffffff; --ink:#0f172a; --ink-secondary:#475569; --muted:#64748b; --brand:#4338ca; --border:#e2e8f0; --radius:1rem; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; min-height:100vh; display:flex; flex-direction:column; }
+    .container { width:min(100% - 2rem, 860px); margin-inline:auto; }
+    .site-header { background:var(--surface); border-bottom:1px solid var(--border); padding-block:1rem; }
+    .header-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    .back-link { color:var(--brand); text-decoration:none; font-weight:600; font-size:0.92rem; }
+    .back-link:hover { text-decoration:underline; }
+    .header-legal { font-size:0.85rem; font-weight:700; color:var(--muted); }
+    main { flex:1 0 auto; padding-block:2.5rem 3.5rem; }
+    .policy-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:clamp(1.5rem,4vw,2.5rem); box-shadow:0 1px 2px rgba(15,23,42,.05),0 6px 20px rgba(15,23,42,.04); }
+    .badge { display:inline-block; padding:0.25rem 0.75rem; border-radius:999px; background:#e0e7ff; color:#312e81; border:1px solid #a5b4fc; font-size:0.8rem; font-weight:700; margin-block-end:0.75rem; }
+    h1 { margin:0 0 0.5rem; font-size:clamp(1.5rem,3.5vw,2.1rem); line-height:1.25; }
+    .updated { margin:0 0 1.75rem; font-size:0.88rem; color:var(--muted); }
+    h2 { margin:1.75rem 0 0.6rem; font-size:1.12rem; color:var(--brand); }
+    p, ul { margin:0 0 0.95rem; color:var(--ink-secondary); font-size:0.97rem; }
+    ul { padding-inline-start:1.25rem; }
+    li + li { margin-block-start:0.45rem; }
+    .notice-box { margin-block:1.25rem; padding:1rem 1.25rem; border-radius:0.75rem; background:#eef2ff; border:1px solid #a5b4fc; color:#1e1b4b; font-size:0.93rem; }
+    .contact-box { margin-block-start:1.5rem; padding:1.25rem; border-radius:0.75rem; background:#f1f5f9; border:1px solid var(--border); }
+    .contact-box p { margin-block-end:0.35rem; }
+    .contact-box p:last-child { margin-block-end:0; }
+    .contact-box a { color:var(--brand); font-weight:600; text-decoration:none; }
+    footer { background:#0f172a; color:#94a3b8; padding-block:1.5rem; font-size:0.85rem; }
+    footer p { margin:0; color:#94a3b8; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="back-link" href="index.html">&larr; Back to Sakata Studio</a>
+      <span class="header-legal">Sakata Studio — Created by Danias</span>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <article class="policy-card">
+        <span class="badge">100% Offline-First &bull; Zero Account Required &bull; Zero Salary Cloud Upload</span>
+        <h1>Privacy Policy — Shift Pay: Roster &amp; Overtime</h1>
+        <p class="updated">Last updated: December 20, 2026 &bull; Package ID: <code>id.shiftpay.sakata.app</code> &bull; Publisher: Sakata Studio — Created by Danias</p>
+        <p>
+          <strong>Shift Pay</strong> is developed and published by <strong>Sakata Studio — Created by Danias</strong>.
+          Shift Pay is an offline-first rotating shift roster calendar and overtime paycheck forecaster designed to help shift workers plan rotating schedules, estimate net take-home pay, track shift differentials, and export personal summaries.
+        </p>
+        <div class="notice-box">
+          <strong>Zero Cloud Upload Guarantee:</strong> Your shift calendar, rotation patterns, hourly rates, monthly base salary, allowances, overtime rules, tax percentages, shift notes, and monthly snapshots stay strictly on your device. Shift Pay <strong>never uploads, sells, or transmits your financial or schedule data</strong> to any external server.
+        </div>
+        <h2>1. Local Data Storage &amp; User Control</h2>
+        <ul>
+          <li><strong>No Account &amp; On-Device Storage:</strong> All roster entries, custom shift configurations, saved rotation patterns, pay rules, and snapshots are stored exclusively inside your device's local storage (<code>@capacitor/preferences</code> / browser local storage).</li>
+          <li><strong>Local Exports &amp; Backups:</strong> Personal Pay Summary PNG cards, CSV spreadsheets, and JSON backups are generated locally on-device and are only saved or shared when you explicitly tap Export (<code>@capacitor/filesystem</code> &amp; <code>@capacitor/share</code>).</li>
+          <li><strong>Erase Anytime:</strong> You can permanently clear all stored roster and pay data at any time via Settings &rarr; Reset All Local Data.</li>
+        </ul>
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly for Google Play Billing / RevenueCat purchase validation and Google AdMob ad serving on the free tier.</li>
+          <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Used to process optional <strong>Shift Pay PRO</strong> subscriptions and lifetime purchases securely through Google Play.</li>
+          <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Google AdMob on the free tier for ad delivery and measurement.</li>
+        </ul>
+        <h2>3. Advertising (Google AdMob) &amp; In-App Purchases (RevenueCat / Google Play Billing)</h2>
+        <ul>
+          <li><strong>Google AdMob (Free Tier):</strong> Free users see non-intrusive ads via Google AdMob (adaptive bottom banner hidden during modals, cooldown-limited interstitials after completed actions, and optional opt-in rewarded video ads to unlock a 24-hour PRO Pass), which may process device advertising identifiers under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Salary figures, shift schedules, and allowances are never shared with ad networks. Upgrading to <strong>Shift Pay PRO</strong> removes all ads immediately.</li>
+          <li><strong>Subscriptions &amp; One-Time Purchases:</strong> Optional PRO plans (Monthly, Yearly, Lifetime) are processed securely through Google Play Billing and validated by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> using anonymous app user IDs and purchase tokens.</li>
+        </ul>
+        <h2>4. Financial Estimation Disclaimer</h2>
+        <p>Shift Pay provides paycheck and overtime calculations for personal forecasting and planning purposes only. Actual payroll figures may vary depending on employer contracts, collective agreements, local labor laws, and statutory tax brackets.</p>
+        <h2>5. Children's Privacy</h2>
+        <p>Shift Pay is intended for general audiences and working adults, and does not knowingly collect personal information from children under 13.</p>
+        <h2>6. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Updates will be posted on this page with an updated effective date.</p>
+        <h2>7. Contact Us</h2>
+        <div class="contact-box">
+          <p><strong>Sakata Studio — Created by Danias</strong></p>
+          <p>Support Email: <a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></p>
+          <p>Website: <a href="https://daniasherlambang.github.io/sakata-studio/">https://daniasherlambang.github.io/sakata-studio/</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer><div class="container"><p>&copy; 2026 Sakata Studio — Created by Danias. All rights reserved.</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Quick Snip: Text Templates | Sakata Studio</title>
+  <meta name="description" content="Official Privacy Policy for Quick Snip by Sakata Studio — Created by Danias." />
+  <style>
+    :root { --bg:#f6f5fa; --surface:#ffffff; --ink:#14111d; --ink-secondary:#4a4559; --muted:#59526b; --brand:#6d28d9; --border:#e4e1ed; --radius:1rem; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; min-height:100vh; display:flex; flex-direction:column; }
+    .container { width:min(100% - 2rem, 860px); margin-inline:auto; }
+    .site-header { background:var(--surface); border-bottom:1px solid var(--border); padding-block:1rem; }
+    .header-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    .back-link { color:var(--brand); text-decoration:none; font-weight:600; font-size:0.92rem; }
+    .back-link:hover { text-decoration:underline; }
+    .header-legal { font-size:0.85rem; font-weight:700; color:var(--muted); }
+    main { flex:1 0 auto; padding-block:2.5rem 3.5rem; }
+    .policy-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:clamp(1.5rem,4vw,2.5rem); box-shadow:0 1px 2px rgba(20,17,29,.05),0 6px 20px rgba(109,40,217,.06); }
+    .badge { display:inline-block; padding:0.25rem 0.75rem; border-radius:999px; background:#ede9fe; color:#5b21b6; border:1px solid #c4b5fd; font-size:0.8rem; font-weight:700; margin-block-end:0.75rem; }
+    h1 { margin:0 0 0.5rem; font-size:clamp(1.5rem,3.5vw,2.1rem); line-height:1.25; }
+    .updated { margin:0 0 1.75rem; font-size:0.88rem; color:var(--muted); }
+    h2 { margin:1.75rem 0 0.6rem; font-size:1.12rem; color:var(--brand); }
+    p, ul { margin:0 0 0.95rem; color:var(--ink-secondary); font-size:0.97rem; }
+    ul { padding-inline-start:1.25rem; }
+    li + li { margin-block-start:0.45rem; }
+    .notice-box { margin-block:1.25rem; padding:1rem 1.25rem; border-radius:0.75rem; background:#f5f3ff; border:1px solid #c4b5fd; color:#2e1065; font-size:0.93rem; }
+    .contact-box { margin-block-start:1.5rem; padding:1.25rem; border-radius:0.75rem; background:#eeecf5; border:1px solid var(--border); }
+    .contact-box p { margin-block-end:0.35rem; }
+    .contact-box p:last-child { margin-block-end:0; }
+    .contact-box a { color:var(--brand); font-weight:600; text-decoration:none; }
+    footer { background:#14111d; color:#b0a9c2; padding-block:1.5rem; font-size:0.85rem; }
+    footer p { margin:0; color:#b0a9c2; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="back-link" href="index.html">&larr; Back to Sakata Studio</a>
+      <span class="header-legal">Sakata Studio — Created by Danias</span>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <article class="policy-card">
+        <span class="badge">100% Offline-First Text Vault &bull; Zero Cloud Sync &bull; Zero Account Required</span>
+        <h1>Privacy Policy — Quick Snip: Text Templates</h1>
+        <p class="updated">Last updated: December 20, 2026 &bull; Package ID: <code>id.quicksnip.sakata.app</code> &bull; Publisher: Sakata Studio — Created by Danias</p>
+        <p>
+          <strong>Quick Snip</strong> is developed and published by <strong>Sakata Studio — Created by Danias</strong>.
+          Quick Snip is a 100% offline-first text template manager, canned reply vault, dynamic <code>{variable}</code> filler, and SMS snippet merger built to keep your templates fast, private, and entirely under your control.
+        </p>
+        <div class="notice-box">
+          <strong>Zero Cloud Upload &amp; Local Convenience Lock Notice:</strong> Quick Snip never creates user accounts and never uploads your snippets, remembered variable values, custom folders, or private Vault notes to any server. If you enable the optional 4-digit Private Vault PIN, it is stored solely on your device as a salted SHA-256 hash — it acts as a <strong>local device convenience lock</strong> and does not provide AES or military-grade encryption. Do not rely on it as the sole safeguard for high-risk credentials.
+        </div>
+        <h2>1. Local Data Storage &amp; User Control</h2>
+        <ul>
+          <li><strong>On-Device Only:</strong> Snippets, folders, remembered <code>{variable}</code> fill-in values, preferences, and optional PIN hash/salt are stored exclusively on your Android device via local storage (<code>@capacitor/preferences</code>).</li>
+          <li><strong>Clipboard &amp; Share Actions:</strong> Text is copied to your device clipboard or passed to the Android system share sheet (<code>@capacitor/share</code>) only when you explicitly tap Copy or Share.</li>
+          <li><strong>JSON Backup &amp; Restore:</strong> Exported JSON backup files are generated locally (<code>@capacitor/filesystem</code>) only when you tap Export JSON, and include an option to exclude Private Vault entries.</li>
+          <li><strong>Full Erasure:</strong> You can delete individual snippets, remove your Vault PIN, or erase all local app data at any time in Settings &rarr; Reset All Local Data.</li>
+        </ul>
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used strictly for Google Play Billing / RevenueCat purchase validation and Google AdMob ad serving on the free tier. Your snippets and notes are never sent over the network.</li>
+          <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Used to process optional <strong>Quick Snip PRO</strong> subscriptions and lifetime purchases securely through Google Play.</li>
+          <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Google AdMob on the free tier for ad delivery and measurement.</li>
+        </ul>
+        <h2>3. Advertising (Google AdMob) &amp; Purchases (RevenueCat / Google Play Billing)</h2>
+        <ul>
+          <li><strong>Google AdMob (Free Tier):</strong> Free users see non-intrusive ads via Google AdMob (adaptive bottom banner hidden on modals and paywall, cooldown-limited interstitials after completed save/export actions, and optional opt-in rewarded video ads for a 24-hour PRO Pass). AdMob may process device advertising identifiers and diagnostics under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Snippet contents are never shared with ad networks. Upgrading to <strong>Quick Snip PRO</strong> removes all ads immediately.</li>
+          <li><strong>Subscriptions &amp; Lifetime Unlock:</strong> Optional PRO plans (Monthly, Yearly, Lifetime) are processed securely through Google Play Billing and validated by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> using anonymous app user IDs and purchase tokens.</li>
+        </ul>
+        <h2>4. Children's Privacy</h2>
+        <p>Quick Snip is intended for general audiences and does not knowingly collect personal information from children under 13.</p>
+        <h2>5. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date.</p>
+        <h2>6. Contact Us</h2>
+        <div class="contact-box">
+          <p><strong>Sakata Studio — Created by Danias</strong></p>
+          <p>Support Email: <a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></p>
+          <p>Website: <a href="https://daniasherlambang.github.io/sakata-studio/">https://daniasherlambang.github.io/sakata-studio/</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer><div class="container"><p>&copy; 2026 Sakata Studio — Created by Danias. All rights reserved.</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Trade Calc: Build &amp; Wire Calc | Sakata Studio</title>
+  <meta name="description" content="Official Privacy Policy for Trade Calc by Sakata Studio — Created by Danias." />
+  <style>
+    :root { --bg:#f5f5f4; --surface:#ffffff; --ink:#1c1917; --ink-secondary:#44403c; --muted:#57534e; --brand:#c2410c; --border:#e4e1dd; --radius:1rem; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; min-height:100vh; display:flex; flex-direction:column; }
+    .container { width:min(100% - 2rem, 860px); margin-inline:auto; }
+    .site-header { background:var(--surface); border-bottom:1px solid var(--border); padding-block:1rem; }
+    .header-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    .back-link { color:var(--brand); text-decoration:none; font-weight:600; font-size:0.92rem; }
+    .back-link:hover { text-decoration:underline; }
+    .header-legal { font-size:0.85rem; font-weight:700; color:var(--muted); }
+    main { flex:1 0 auto; padding-block:2.5rem 3.5rem; }
+    .policy-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:clamp(1.5rem,4vw,2.5rem); box-shadow:0 1px 2px rgba(28,25,23,.05),0 6px 20px rgba(28,25,23,.04); }
+    .badge { display:inline-block; padding:0.25rem 0.75rem; border-radius:999px; background:#ffedd5; color:#9a3412; border:1px solid #fdba74; font-size:0.8rem; font-weight:700; margin-block-end:0.75rem; }
+    h1 { margin:0 0 0.5rem; font-size:clamp(1.5rem,3.5vw,2.1rem); line-height:1.25; }
+    .updated { margin:0 0 1.75rem; font-size:0.88rem; color:var(--muted); }
+    h2 { margin:1.75rem 0 0.6rem; font-size:1.12rem; color:var(--brand); }
+    p, ul { margin:0 0 0.95rem; color:var(--ink-secondary); font-size:0.97rem; }
+    ul { padding-inline-start:1.25rem; }
+    li + li { margin-block-start:0.45rem; }
+    .notice-box { margin-block:1.25rem; padding:1rem 1.25rem; border-radius:0.75rem; background:#fff7ed; border:1px solid #fdba74; color:#7c2d12; font-size:0.93rem; }
+    .contact-box { margin-block-start:1.5rem; padding:1.25rem; border-radius:0.75rem; background:#f1f0ee; border:1px solid var(--border); }
+    .contact-box p { margin-block-end:0.35rem; }
+    .contact-box p:last-child { margin-block-end:0; }
+    .contact-box a { color:var(--brand); font-weight:600; text-decoration:none; }
+    footer { background:#1c1917; color:#b5b0aa; padding-block:1.5rem; font-size:0.85rem; }
+    footer p { margin:0; color:#b5b0aa; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="back-link" href="index.html">&larr; Back to Sakata Studio</a>
+      <span class="header-legal">Sakata Studio — Created by Danias</span>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <article class="policy-card">
+        <span class="badge">100% Offline-First Utility &bull; Zero Account Required &bull; Local Device Storage</span>
+        <h1>Privacy Policy — Trade Calc: Build &amp; Wire Calc</h1>
+        <p class="updated">Last updated: December 20, 2026 &bull; Package ID: <code>id.tradecalc.sakata.app</code> &bull; Publisher: Sakata Studio — Created by Danias</p>
+        <p>
+          <strong>Trade Calc</strong> is developed and published by <strong>Sakata Studio — Created by Danias</strong>.
+          Trade Calc is a 100% offline-first construction and electrical field calculator featuring wire gauge and voltage drop sizing, conduit fill calculations, concrete/brick/paint/tile/lumber/HVAC BTU estimators, and saved job quote sheets.
+        </p>
+        <div class="notice-box">
+          <strong>Local-First Guarantee:</strong> Trade Calc requires <strong>no account, no login, no location tracking, and no cloud upload</strong>. Your saved jobs, client names, notes, unit prices, and calculation preferences are stored exclusively on your device and are <strong>never uploaded, sold, or shared</strong> with any external server.
+        </div>
+        <h2>1. Local Data &amp; User Exports</h2>
+        <ul>
+          <li><strong>On-Device Storage:</strong> Saved job estimates, material lists, unit system, currency, language, and theme preferences are stored locally via <code>@capacitor/preferences</code> (or browser <code>localStorage</code> on web preview).</li>
+          <li><strong>Exports &amp; Backups:</strong> 1080×1350 Quote PNG cards, RFC-4180 CSV files, printable quote sheets, and JSON backup files are generated locally on-device and are only saved or shared when you explicitly tap an export button (<code>@capacitor/filesystem</code> &amp; <code>@capacitor/share</code>).</li>
+          <li><strong>Full Data Control:</strong> You can delete individual jobs or permanently clear all stored data at any time via Settings &rarr; Reset Local Data.</li>
+        </ul>
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely for Google Play Billing / RevenueCat purchase validation and Google AdMob ad serving on the free tier.</li>
+          <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Used to process optional <strong>Trade Calc PRO</strong> subscriptions and lifetime purchases securely through Google Play.</li>
+          <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Google AdMob on the free tier for ad delivery and measurement.</li>
+        </ul>
+        <h2>3. Advertising (Google AdMob) &amp; In-App Purchases (RevenueCat / Google Play Billing)</h2>
+        <ul>
+          <li><strong>Google AdMob (Free Tier):</strong> Free users may view non-intrusive ads via Google AdMob (adaptive bottom banner, cooldown-limited interstitials after completed quote exports or saves, and optional opt-in rewarded video ads to unlock a 24-hour PRO Pass), governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Job quotes and calculation inputs are never shared with ad networks. Upgrading to <strong>Trade Calc PRO</strong> removes all ads immediately.</li>
+          <li><strong>Subscriptions &amp; One-Time Purchases:</strong> Optional PRO plans (Monthly, Yearly, Lifetime) are processed securely through Google Play Billing and validated by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> using anonymous app user IDs and purchase tokens.</li>
+        </ul>
+        <h2>4. Engineering Disclaimer</h2>
+        <p>Estimates for planning only; always verify with licensed engineers &amp; local electrical/building codes. Trade Calc is provided as a convenient estimating utility and does not replace certified engineering sign-off.</p>
+        <h2>5. Children's Privacy</h2>
+        <p>Trade Calc is intended for general audiences and does not knowingly collect personal information from children under 13.</p>
+        <h2>6. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date.</p>
+        <h2>7. Contact Us</h2>
+        <div class="contact-box">
+          <p><strong>Sakata Studio — Created by Danias</strong></p>
+          <p>Support Email: <a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></p>
+          <p>Website: <a href="https://daniasherlambang.github.io/sakata-studio/">https://daniasherlambang.github.io/sakata-studio/</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer><div class="container"><p>&copy; 2026 Sakata Studio — Created by Danias. All rights reserved.</p></div></footer>
+</body>
+</html>

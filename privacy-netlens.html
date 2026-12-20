@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Net Lens: Wi-Fi &amp; LAN Meter | Sakata Studio</title>
+  <meta name="description" content="Official Privacy Policy for Net Lens by Sakata Studio — Created by Danias." />
+  <style>
+    :root { --bg:#f4f7fa; --surface:#ffffff; --ink:#0f1722; --ink-secondary:#3e4c5e; --muted:#526173; --brand:#0369a1; --border:#dde5ee; --radius:1rem; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; min-height:100vh; display:flex; flex-direction:column; }
+    .container { width:min(100% - 2rem, 860px); margin-inline:auto; }
+    .site-header { background:var(--surface); border-bottom:1px solid var(--border); padding-block:1rem; }
+    .header-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    .back-link { color:var(--brand); text-decoration:none; font-weight:600; font-size:0.92rem; }
+    .back-link:hover { text-decoration:underline; }
+    .header-legal { font-size:0.85rem; font-weight:700; color:var(--muted); }
+    main { flex:1 0 auto; padding-block:2.5rem 3.5rem; }
+    .policy-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:clamp(1.5rem,4vw,2.5rem); box-shadow:0 1px 2px rgba(15,23,34,.05),0 6px 20px rgba(15,23,34,.04); }
+    .badge { display:inline-block; padding:0.25rem 0.75rem; border-radius:999px; background:#e0f2fe; color:#075985; border:1px solid #7dd3fc; font-size:0.8rem; font-weight:700; margin-block-end:0.75rem; }
+    h1 { margin:0 0 0.5rem; font-size:clamp(1.5rem,3.5vw,2.1rem); line-height:1.25; }
+    .updated { margin:0 0 1.75rem; font-size:0.88rem; color:var(--muted); }
+    h2 { margin:1.75rem 0 0.6rem; font-size:1.12rem; color:var(--brand); }
+    p, ul { margin:0 0 0.95rem; color:var(--ink-secondary); font-size:0.97rem; }
+    ul { padding-inline-start:1.25rem; }
+    li + li { margin-block-start:0.45rem; }
+    .notice-box { margin-block:1.25rem; padding:1rem 1.25rem; border-radius:0.75rem; background:#f0f9ff; border:1px solid #7dd3fc; color:#0c4a6e; font-size:0.93rem; }
+    .contact-box { margin-block-start:1.5rem; padding:1.25rem; border-radius:0.75rem; background:#e9eff5; border:1px solid var(--border); }
+    .contact-box p { margin-block-end:0.35rem; }
+    .contact-box p:last-child { margin-block-end:0; }
+    .contact-box a { color:var(--brand); font-weight:600; text-decoration:none; }
+    footer { background:#0b1117; color:#a8b7c9; padding-block:1.5rem; font-size:0.85rem; }
+    footer p { margin:0; color:#a8b7c9; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="back-link" href="index.html">&larr; Back to Sakata Studio</a>
+      <span class="header-legal">Sakata Studio — Created by Danias</span>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <article class="policy-card">
+        <span class="badge">100% Offline-First &bull; Zero Background Wi-Fi Scanning &bull; Zero Location Tracking</span>
+        <h1>Privacy Policy — Net Lens: Wi-Fi &amp; LAN Meter</h1>
+        <p class="updated">Last updated: December 20, 2026 &bull; Package ID: <code>id.netlens.sakata.app</code> &bull; Publisher: Sakata Studio — Created by Danias</p>
+        <p>
+          <strong>Net Lens</strong> is developed and published by <strong>Sakata Studio — Created by Danias</strong>.
+          Net Lens is an offline-first network and LAN utility providing an IPv4/CIDR subnet calculator, subnet splitter, VLSM helper, manual room-by-room Wi-Fi signal floor heatmap log, offline port &amp; DNS reference, router troubleshooting checklist, and bandwidth transfer time calculator.
+        </p>
+        <div class="notice-box">
+          <strong>Zero Fake Scans &amp; Zero Location Tracking Guarantee:</strong> Net Lens <strong>never requests GPS or fine/coarse location permissions</strong>, never scans nearby Wi-Fi SSIDs/BSSIDs in the background, never sniffs network packets, and never accesses router passwords. Room signal heatmaps are created solely from manual dBm values entered by you.
+        </div>
+        <h2>1. Local Data &amp; On-Device Privacy</h2>
+        <ul>
+          <li><strong>No Account &amp; 100% On-Device Storage:</strong> Your saved floor plans, room dBm logs, VLSM segments, router troubleshooting checklist progress, and app preferences are stored exclusively on your device via local storage (<code>@capacitor/preferences</code> / browser <code>localStorage</code>).</li>
+          <li><strong>Optional User-Triggered Online RTT Probe:</strong> If you explicitly tap <em>Check Online RTT</em> in the Rooms tab, the app sends 3 lightweight HTTPS <code>HEAD</code> timing requests to a public endpoint (Cloudflare) solely to estimate round-trip latency including DNS/TLS overhead. No personal data, room names, or subnet plans are sent in that request.</li>
+          <li><strong>Read-Only Browser Link Estimate:</strong> Where exposed by your browser/WebView, Net Lens displays read-only <code>navigator.connection</code> values locally (effective type, estimated downlink, estimated RTT) without uploading them.</li>
+          <li><strong>Exports &amp; Backups:</strong> PNG Coverage Report Cards, CSV exports, and JSON backups are generated locally on your device and are only saved or shared when you tap Export (<code>@capacitor/filesystem</code> &amp; <code>@capacitor/share</code>).</li>
+          <li><strong>Full User Control:</strong> You can delete any floor plan or room, or permanently clear all saved local data at any time via Settings &rarr; Reset All Local Data.</li>
+        </ul>
+        <h2>2. Permissions Used</h2>
+        <ul>
+          <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used for optional user-triggered online RTT checks, Google Play Billing / RevenueCat purchase validation, and Google AdMob ad serving on the free tier.</li>
+          <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Used to process optional <strong>Net Lens PRO</strong> subscriptions and lifetime purchases securely via Google Play.</li>
+          <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Google AdMob on the free tier for ad delivery and measurement.</li>
+        </ul>
+        <h2>3. Advertising (Google AdMob) &amp; In-App Purchases (RevenueCat / Google Play Billing)</h2>
+        <ul>
+          <li><strong>Google AdMob (Free Tier):</strong> Free users see non-intrusive ads via Google AdMob (adaptive bottom banner hidden on modals/paywall, cooldown-limited interstitials after completed actions, and optional opt-in rewarded video ads to unlock a 24-hour PRO Pass). AdMob may process device advertising identifiers and diagnostics under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Your subnet designs, room logs, and notes are never shared with ad networks. Upgrading to <strong>Net Lens PRO</strong> disables all ads immediately.</li>
+          <li><strong>Subscriptions &amp; One-Time Purchases:</strong> Optional PRO plans (Monthly, Yearly, Lifetime) are processed securely through Google Play Billing and validated by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> using anonymous app user IDs and purchase tokens.</li>
+        </ul>
+        <h2>4. Technical Scope &amp; Disclaimer</h2>
+        <p>Net Lens is an engineering, educational, and home-network planning utility. HTTPS HEAD round-trip estimates include DNS and TLS overhead and are not equivalent to raw ICMP ping or hardware RF spectrum measurements.</p>
+        <h2>5. Children's Privacy</h2>
+        <p>Net Lens is intended for general audiences and does not knowingly collect personal information from children under 13.</p>
+        <h2>6. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date.</p>
+        <h2>7. Contact Us</h2>
+        <div class="contact-box">
+          <p><strong>Sakata Studio — Created by Danias</strong></p>
+          <p>Support Email: <a href="mailto:sakatagodev@gmail.com">sakatagodev@gmail.com</a></p>
+          <p>Website: <a href="https://daniasherlambang.github.io/sakata-studio/">https://daniasherlambang.github.io/sakata-studio/</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer><div class="container"><p>&copy; 2026 Sakata Studio — Created by Danias. All rights reserved.</p></div></footer>
+</body>
+</html>
